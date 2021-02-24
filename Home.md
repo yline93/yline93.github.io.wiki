@@ -51,37 +51,27 @@
         </span>
         <span>
           2 min read
-        </span>
-        
+        </span> 
           <a href="http://localhost:4000/tag/4imeCSp7R/" class="post-tag">
             # Gridea
-          </a>
-        
-      </div>
-      
+          </a>       
+      </div>    
         <a href="http://localhost:4000/post/hello-gridea/" class="post-feature-image" style="background-image: url('http://localhost:4000/post-images/hello-gridea.png')">
         </a>
-      
       <div class="post-abstract">
         <p>👏  欢迎使用 <strong>Gridea</strong> ！<br>
 ✍️  <strong>Gridea</strong> 一个静态博客写作客户端。你可以用它来记录你的生活、心情、知识、笔记、创意... ...</p>
-
       </div>
-    </article>
-  
+    </article> 
 </div>   
         <div class="pagination-container">
-  
-</div>
-
-    
+</div>  
         <div class="site-footer">
   Powered by <a href="https://github.com/getgridea/gridea" target="_blank">Gridea</a>
   <a class="rss" href="http://localhost:4000/atom.xml" target="_blank">
     <i class="ri-rss-line"></i> RSS
   </a>
 </div>
-
       </div>
     </div>
   </body>
